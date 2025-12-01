@@ -1,0 +1,114 @@
+/* ====== GLOBAL ====== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f6f6f6;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 40px 15px;
+    background: #222;
+    color: white;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* ===== FILTER BUTTONS ===== */
+.filter-section {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background: #ddd;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: #333;
+    color: white;
+}
+
+/* ===== GALLERY ===== */
+.gallery {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+    gap: 15px;
+}
+
+.gallery a {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.gallery a:hover img {
+    transform: scale(1.1);
+    filter: brightness(70%);
+}
+
+/* ===== ABOUT SECTION ===== */
+.about {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.about h2 {
+    margin-bottom: 10px;
+}
+
+.about p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+    opacity: 0.8;
+}
+
+.socials {
+    margin-top: 20px;
+}
+
+.socials a {
+    margin: 0 10px;
+    font-size: 24px;
+    color: #444;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    color: #000;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+    margin-top: 40px;
+}
